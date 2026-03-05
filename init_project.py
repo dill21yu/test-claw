@@ -90,3 +90,5 @@ python init_project.py
 
 if __name__ == "__main__":
     init_project()
+
+# Issue: 由 OpenClaw 自动创建并关联
