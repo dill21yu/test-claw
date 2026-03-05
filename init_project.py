@@ -2,6 +2,8 @@
 """
 项目初始化脚本
 用于创建标准的 Python 项目结构
+
+注意: 此脚本用于初始化 Python 项目结构，创建标准目录和基础文件
 """
 
 import os
@@ -88,3 +90,5 @@ python init_project.py
 
 if __name__ == "__main__":
     init_project()
+
+# Issue: 由 OpenClaw 自动创建并关联
